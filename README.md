@@ -1,21 +1,23 @@
 # Ranking Luxury Cloth
 
-A lightweight static storefront MVP for Ranking Luxury Cloth's men's suit and tailoring collection. It uses plain HTML, CSS, and JavaScript and deploys to GitHub Pages when changes are pushed to `main`.
+A lightweight static storefront MVP for Ranking Luxury Cloth's men's clothing collections. It uses plain HTML, CSS, and JavaScript and deploys to GitHub Pages when changes are pushed to `main`.
 
 ## What is included
 
+- Three men's categories: Suits, Designers and Caftan.
 - Ten numbered men's suit concepts spanning classic, modern, relaxed and formal cuts.
+- A Designers gallery using the three editorial photos currently available in `assets/photos/`.
+- An empty Caftan photo area reserved for the owner's upcoming images.
 - Search, an interactive shortlist, and direct email enquiries with visitor reply details.
 - A scripted style assistant and direct email feedback/enquiry forms using Formspree.
-- Owner-supplied editorial photographs stored locally in `assets/photos/`.
 
-The ten suit visuals are locally hosted vector design concepts, not photoreal product shots or confirmed stock. Confirm final designs, fabrics, measurements, prices, and availability with the business before presenting any concept as a finished garment.
+The ten suit visuals are locally hosted vector design concepts, not photoreal product shots or confirmed stock. The available Designers photos are editorial references, not confirmed product listings. Seven separately named photos referenced in a prior request were not present in this checkout; add them to `assets/photos/` when available. Confirm designs, fabrics, measurements, prices, and availability with the business before presenting any concept as a finished garment.
 
 ## Updating the collection
 
-Edit product cards in `index.html` to change names, images, descriptions, and RLC identifiers. Keep the matching entries in the `pieces` array in `script.js` in sync; the array supplies shortlist and enquiry details. Add or edit suit categories in the filter buttons and the corresponding card `data-style` values.
+Edit product cards in `index.html` to change names, images, descriptions, and RLC identifiers. Keep the matching entries in the `pieces` array in `script.js` in sync; the array supplies shortlist and enquiry details. Add or edit suit cuts in the filter buttons and the corresponding card `data-style` values.
 
-Replace the suit concept illustrations in `assets/suits/` with approved product photography when available. Owner and editorial photos are under `assets/photos/`.
+Replace the suit concept illustrations in `assets/suits/` with approved product photography when available. Update the Designer gallery image paths in `index.html` as additional men's fashion photos are supplied. Add Caftan photos to `assets/photos/` and create product cards in the empty Caftan section when ready.
 
 ## Feedback and enquiries
 

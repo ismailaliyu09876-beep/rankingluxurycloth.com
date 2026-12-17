@@ -144,21 +144,6 @@ document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && shortlistPanel.classList.contains("is-open")) closeShortlist();
 });
 
-document.querySelectorAll(".designer-choice").forEach((button) => {
-  button.addEventListener("click", () => {
-    activeFilter = button.dataset.pick;
-    const selectedFilter = filters.find((filter) => filter.dataset.filter === activeFilter);
-    filters.forEach((filter) => {
-      const selected = filter === selectedFilter;
-      filter.classList.toggle("is-active", selected);
-      filter.setAttribute("aria-pressed", String(selected));
-    });
-    searchInput.value = "";
-    filterPieces();
-    document.querySelector("#collection").scrollIntoView({ behavior: "smooth" });
-  });
-});
-
 shortlistItems.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && shortlistPanel.classList.contains("is-open")) closeShortlist();
 });
@@ -265,11 +250,17 @@ function addChatMessage(text, sender) {
 
 function assistantReply(message) {
   const normalized = message.toLowerCase();
+  if (/\b(caftan|kaftan)\b/.test(normalized)) {
+    return "The men's caftan category is being prepared. Its photo area is reserved, and the owner will add caftan pictures when they are ready.";
+  }
+  if (/\b(designer|designers)\b/.test(normalized)) {
+    return "The Designers section shows the men's style photos currently available. Contact the owner to ask about a specific look.";
+  }
   if (/\b(number|numbered|edition|rlc|001|002|003|004|005|006|007|008|009|010)\b/.test(normalized)) {
     return "Each suit concept has an RLC number so you can easily ask about it. Save the styles you like and send the owner their names and concept-image links. These are design illustrations, not confirmed stock.";
   }
   if (/\b(collection|browse|clothes|clothing|pieces|styles)\b/.test(normalized)) {
-    return "Explore ten men's suit concepts: classic two-piece and three-piece cuts, double-breasted tailoring, modern slim fits, relaxed linen, and formal occasion styles. Filter by cut or save a look to ask the owner about real garments.";
+    return "Browse the three men's categories: Suits, Designers and Caftan. The suit section has ten illustrated concepts, the Designers section shows available style photos, and caftan photos will be added later.";
   }
   if (/\b(price|cost|pay|payment|buy|order|available|availability|delivery|shipping|size)\b/.test(normalized)) {
     return "I can’t confirm prices, measurements, fabric, delivery or stock automatically. Save the suit style and send an enquiry, or choose “Talk to the owner” so they can reply by email.";
@@ -305,8 +296,8 @@ document.querySelectorAll("[data-chat-action]").forEach((button) => {
   button.addEventListener("click", () => {
     const action = button.dataset.chatAction;
     if (action === "collection") {
-      addChatMessage("Show me the suit collection", "visitor");
-      addChatMessage("Of course! I’ll take you to the ten men's suit concepts. Filter by classic, modern, relaxed or formal styles.", "assistant");
+      addChatMessage("Show me the men's collections", "visitor");
+      addChatMessage("Of course! Browse Suits, Designers and Caftan. The suit section has ten style concepts, and the caftan section is ready for photos.", "assistant");
       document.querySelector("#collection").scrollIntoView({ behavior: "smooth" });
       return;
     }
