@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#e6dfd0"/><stop offset="1" stop-color="#c1b298"/></linearGradient>
+    <linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#c9b896"/><stop offset="1" stop-color="#968367"/></linearGradient>
+    <pattern id="weave" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 2h8M2 0v8" stroke="#fff" stroke-opacity=".14" stroke-width=".6"/></pattern>
+  </defs>
+  <rect width="400" height="560" fill="url(#room)"/><circle cx="326" cy="82" r="68" fill="#fff6dc" opacity=".18"/>
+  <ellipse cx="201" cy="522" rx="112" ry="14" fill="#514839" opacity=".16"/>
+  <path d="M174 131h53v70h-53z" fill="#a8785c"/><ellipse cx="201" cy="103" rx="46" ry="56" fill="#b18265"/>
+  <path d="M154 101q5-56 49-59 42 5 48 59-35-23-97 1" fill="#332820"/>
+  <path d="m169 175 32 26 32-26 78 35 40 153-57 18-31-89 10 212H123l10-212-31 89-57-18 40-153z" fill="url(#cloth)"/>
+  <path d="m169 175 32 26-40 114-33-104zm64 0-32 26 40 114 33-104z" fill="#ede6d7"/>
+  <path d="m188 201 13 13 13-13-5 72-8 12-8-12z" fill="#806b50"/>
+  <path d="M145 390h52v15h-52zm61 0h52v15h-52z" fill="#a48e6b"/>
+  <circle cx="211" cy="316" r="3" fill="#625844"/><circle cx="211" cy="346" r="3" fill="#625844"/>
+  <path d="M125 430h76l-7 130h-72zm82 0h76l7 130h-72z" fill="#968367"/>
+  <path d="M0 0h400v560H0z" fill="url(#weave)" opacity=".55"/>
+</svg>

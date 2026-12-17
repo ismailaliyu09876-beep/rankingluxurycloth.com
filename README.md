@@ -1,25 +1,25 @@
 # Ranking Luxury Cloth
 
-A lightweight static storefront MVP for a curated, numbered clothing collection. It uses plain HTML, CSS, and JavaScript and deploys to GitHub Pages when changes are pushed to `main`.
+A lightweight static storefront MVP for Ranking Luxury Cloth's men's suit and tailoring collection. It uses plain HTML, CSS, and JavaScript and deploys to GitHub Pages when changes are pushed to `main`.
 
 ## What is included
 
-- Six sample numbered collection pieces with four filterable design directions.
-- Search, an interactive shortlist, and an enquiry message visitors can share from their device.
-- A feedback form that creates a message for visitors to share manually. There is no backend, payment processing, or automatic data collection.
-- Owner-supplied photographs stored locally in `assets/photos/`.
+- Ten numbered men's suit concepts spanning classic, modern, relaxed and formal cuts.
+- Search, an interactive shortlist, and direct email enquiries with visitor reply details.
+- A scripted style assistant and direct email feedback/enquiry forms using Formspree.
+- Owner-supplied editorial photographs stored locally in `assets/photos/`.
 
-The collection names, numbered pieces, and illustrations are starter content. Confirm final designs, numbering, stock, and prices with the business before presenting them as confirmed inventory. Availability and pricing are handled by direct enquiry.
+The ten suit visuals are locally hosted vector design concepts, not photoreal product shots or confirmed stock. Confirm final designs, fabrics, measurements, prices, and availability with the business before presenting any concept as a finished garment.
 
 ## Updating the collection
 
-Edit product cards in `index.html` to change names, images, descriptions, and edition identifiers. Keep the matching entries in the `pieces` array in `script.js` in sync; the array supplies shortlist and share-message details. Add or edit design directions in both the filter buttons and the corresponding card `data-style` values.
+Edit product cards in `index.html` to change names, images, descriptions, and RLC identifiers. Keep the matching entries in the `pieces` array in `script.js` in sync; the array supplies shortlist and enquiry details. Add or edit suit categories in the filter buttons and the corresponding card `data-style` values.
 
-Replace the owner and collection photos under `assets/photos/` when updated images are available. Keep filenames in `index.html` in sync with any rename.
+Replace the suit concept illustrations in `assets/suits/` with approved product photography when available. Owner and editorial photos are under `assets/photos/`.
 
 ## Feedback and enquiries
 
-The feedback and selected-piece enquiry forms submit to Formspree (`https://formspree.io/f/xaejbgjl`), which processes entries and forwards them to the business email configured and verified in Formspree. Visitors provide their email address in the Reply-To field so the owner can respond directly. Selected-piece enquiries include links to the corresponding hosted product photos; images are not attached. The static site does not store submissions. Formspree is a third-party service; review its privacy terms and submission limits.
+The feedback and selected-suit enquiry forms submit to Formspree (`https://formspree.io/f/xaejbgjl`), which processes entries and forwards them to the business email configured and verified in Formspree. Visitors provide their email address in the Reply-To field so the owner can respond directly. Selected-suit enquiries include links to concept illustrations; images are not attached. The static site does not store submissions. Formspree is a third-party service; review its privacy terms and submission limits.
 
 The on-page Style Assistant provides scripted answers for basic collection questions and can forward the chat transcript and visitor email to the same Formspree inbox. It is not generative AI and does not provide live agent chat; the owner replies asynchronously by email.
 

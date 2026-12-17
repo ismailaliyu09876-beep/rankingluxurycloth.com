@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#d9d3c7"/><stop offset="1" stop-color="#b6b0a4"/></linearGradient>
+    <linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#243b54"/><stop offset="1" stop-color="#101e30"/></linearGradient>
+    <linearGradient id="shirt" x2="1"><stop stop-color="#fffdf7"/><stop offset="1" stop-color="#d9d9d1"/></linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#room)"/><path d="M20 0h45v560H20zm315 0h65v560h-65z" fill="#ffffff" opacity=".12"/>
+  <ellipse cx="204" cy="521" rx="114" ry="15" fill="#31342f" opacity=".18"/>
+  <path d="M172 130h56v74h-56z" fill="#845f4d"/><ellipse cx="200" cy="104" rx="48" ry="58" fill="#9b735c"/>
+  <path d="M152 100q6-66 53-61 40 4 47 59-33-23-100 2" fill="#242421"/>
+  <path d="M165 178 200 205l35-27 79 34 49 160-61 21-24-89 8 203H114l8-203-25 89-58-21 49-160z" fill="url(#cloth)"/>
+  <path d="m165 178 35 27-44 111-39-95zm70 0-35 27 44 111 39-95z" fill="url(#shirt)"/>
+  <path d="m188 205 12 13 12-13-5 72-7 12-7-12z" fill="#a38d6e"/>
+  <path d="M200 205v226" stroke="#8390a0" stroke-width="2" opacity=".55"/>
+  <circle cx="211" cy="313" r="3" fill="#c6ad7c"/><circle cx="211" cy="344" r="3" fill="#c6ad7c"/>
+  <path d="M137 392h53v15h-53zm72 0h54v15h-54z" fill="#1b2b3c"/>
+  <path d="M122 430h76l-7 130h-73zm81 0h75l7 130h-75z" fill="#17283a"/>
+  <path d="M155 188 130 315m113-127 26 127" fill="none" stroke="#718094" stroke-width="2" opacity=".5"/>
+  <path d="M155 189q45 20 90 0" fill="none" stroke="#a9a18f" stroke-width="1" opacity=".45"/>
+</svg>

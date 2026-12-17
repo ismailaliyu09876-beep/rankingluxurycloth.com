@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560">
+  <defs>
+    <linearGradient id="room" x2="0" y2="1"><stop stop-color="#d8d3c4"/><stop offset="1" stop-color="#aaa88f"/></linearGradient>
+    <linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#59634b"/><stop offset="1" stop-color="#343c30"/></linearGradient>
+  </defs>
+  <rect width="400" height="560" fill="url(#room)"/><path d="M0 410h400v150H0z" fill="#777764" opacity=".13"/>
+  <ellipse cx="202" cy="522" rx="114" ry="15" fill="#2f332a" opacity=".18"/>
+  <path d="M174 130h52v72h-52z" fill="#956d53"/><ellipse cx="200" cy="103" rx="46" ry="57" fill="#a97a5e"/>
+  <path d="M154 101q4-56 46-60 42 3 48 61-42-23-94-1" fill="#28241f"/>
+  <path d="m167 178 33 25 33-25 80 32 38 155-55 16-31-87 11 206H125l11-206-31 87-55-16 38-155z" fill="url(#cloth)"/>
+  <path d="m167 178 33 25-43 110-31-98zm66 0-33 25 43 110 31-98z" fill="#e6e3d8"/>
+  <path d="m189 203 11 12 11-12-4 65-7 11-7-11z" fill="#71634c"/>
+  <path d="M145 290h38v38h-38zm73 0h38v38h-38z" fill="#46503b" stroke="#9e9e83" stroke-width="2"/>
+  <path d="M143 379h52v15h-52zm61 0h52v15h-52z" fill="#454c38"/>
+  <path d="M126 430h74l-7 130h-70zm80 0h74l7 130h-70z" fill="#414936"/>
+  <path d="M149 201q-10 42 3 82m96-82q10 42-3 82" fill="none" stroke="#a8aa8a" stroke-width="2" opacity=".55"/>
+</svg>

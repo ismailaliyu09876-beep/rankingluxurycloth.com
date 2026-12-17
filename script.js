@@ -1,10 +1,14 @@
 const pieces = [
-  { id: "001", name: "Shoreline shirt", direction: "The Essentialist" },
-  { id: "002", name: "Clean Cut overshirt", direction: "The Tailor" },
-  { id: "003", name: "Earth Form tunic", direction: "The Artisan" },
-  { id: "004", name: "After Hours set", direction: "The Statement" },
-  { id: "005", name: "Still Form coat", direction: "The Essentialist" },
-  { id: "006", name: "Open Horizon shirt", direction: "The Tailor" },
+  { id: "001", name: "Heritage Navy", direction: "Classic · Two-piece" },
+  { id: "002", name: "Midnight Double", direction: "Formal · Double-breasted" },
+  { id: "003", name: "Charcoal Modern", direction: "Modern · Slim fit" },
+  { id: "004", name: "Sand Linen", direction: "Relaxed · Summer linen" },
+  { id: "005", name: "Charcoal Three-Piece", direction: "Classic · Three-piece" },
+  { id: "006", name: "Black Tie", direction: "Formal · Evening" },
+  { id: "007", name: "Blue Windowpane", direction: "Modern · Windowpane" },
+  { id: "008", name: "Olive Travel", direction: "Relaxed · Unstructured" },
+  { id: "009", name: "Ivory Occasion", direction: "Formal · Occasion" },
+  { id: "010", name: "Executive Midnight", direction: "Classic · Business" },
 ];
 
 const cards = [...document.querySelectorAll(".piece-card")];
@@ -44,7 +48,7 @@ function filterPieces() {
     if (visible) visibleCount += 1;
   });
 
-  resultsLabel.textContent = `Showing ${visibleCount} numbered ${visibleCount === 1 ? "piece" : "pieces"}`;
+  resultsLabel.textContent = `Showing ${visibleCount} numbered suit ${visibleCount === 1 ? "style" : "styles"}`;
   emptyResults.hidden = visibleCount > 0;
 }
 
@@ -261,14 +265,14 @@ function addChatMessage(text, sender) {
 
 function assistantReply(message) {
   const normalized = message.toLowerCase();
-  if (/\b(number|numbered|edition|rlc|001|002|003|004|005|006)\b/.test(normalized)) {
-    return "Each sample has an RLC number to make it easy to refer to. Save pieces to your shortlist to email the owner their names and photo links. Numbers are sample identifiers, not confirmed stock.";
+  if (/\b(number|numbered|edition|rlc|001|002|003|004|005|006|007|008|009|010)\b/.test(normalized)) {
+    return "Each suit concept has an RLC number so you can easily ask about it. Save the styles you like and send the owner their names and concept-image links. These are design illustrations, not confirmed stock.";
   }
   if (/\b(collection|browse|clothes|clothing|pieces|styles)\b/.test(normalized)) {
-    return "We have six sample styles across four design directions. Tap “Explore the collection” to browse and filter them. The samples are for preview; ask the owner to confirm real designs and availability.";
+    return "Explore ten men's suit concepts: classic two-piece and three-piece cuts, double-breasted tailoring, modern slim fits, relaxed linen, and formal occasion styles. Filter by cut or save a look to ask the owner about real garments.";
   }
   if (/\b(price|cost|pay|payment|buy|order|available|availability|delivery|shipping|size)\b/.test(normalized)) {
-    return "I can’t confirm prices, sizes, delivery, or stock automatically. Save the piece and send an enquiry, or choose “Talk to the owner” so they can reply by email.";
+    return "I can’t confirm prices, measurements, fabric, delivery or stock automatically. Save the suit style and send an enquiry, or choose “Talk to the owner” so they can reply by email.";
   }
   if (/\b(owner|human|agent|person|support|help|contact|email)\b/.test(normalized)) {
     chatHandoff.hidden = false;
@@ -301,8 +305,8 @@ document.querySelectorAll("[data-chat-action]").forEach((button) => {
   button.addEventListener("click", () => {
     const action = button.dataset.chatAction;
     if (action === "collection") {
-      addChatMessage("Show me the collection", "visitor");
-      addChatMessage("Of course! I’ll take you to the six sample pieces. Select a design direction or search by name to explore.", "assistant");
+      addChatMessage("Show me the suit collection", "visitor");
+      addChatMessage("Of course! I’ll take you to the ten men's suit concepts. Filter by classic, modern, relaxed or formal styles.", "assistant");
       document.querySelector("#collection").scrollIntoView({ behavior: "smooth" });
       return;
     }
