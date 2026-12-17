@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#172c2b" />
+    <meta name="description" content="Discover limited, numbered clothing collections from Ranking Luxury Cloth. Find a design direction, shortlist a piece, and share feedback directly." />
+    <title>Ranking Luxury Cloth — The Considered Collection</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23172c2b'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='42' font-family='serif' fill='%23f1eadc'%3ER%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="topline">
+      <span>A considered wardrobe. A numbered edit.</span>
+      <a href="#collection">Explore the collection <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Ranking Luxury Cloth home">
+        <span class="wordmark-icon">R</span>
+        <span class="wordmark-name">RANKING <b>LUXURY CLOTH</b></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#collection">The collection</a>
+        <a href="#designers">Design directions</a>
+        <a href="#story">Our story</a>
+        <a href="#feedback">Your feedback</a>
+      </nav>
+      <button class="shortlist-trigger" type="button" aria-label="Open your shortlist">
+        Shortlist <span class="shortlist-count" id="shortlistCount">0</span>
+      </button>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A small collection, chosen well</p>
+          <h1>Wear what<br />feels <em>like you.</em></h1>
+          <p class="hero-description">A limited edit of thoughtful pieces. Discover the design direction you love, then tell us what should come next.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#collection">Explore the edit <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#designers">Find your style <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-number">01—06</span>
+            <span>Six looks. A preview of the point of view.</span>
+          </div>
+        </div>
+        <div class="hero-image-wrap">
+          <img class="hero-image" src="assets/photos/collection-coast.jpg" alt="The collection owner wearing a striped shirt at the ocean" />
+          <div class="image-caption">
+            <span>THE FIRST EDIT</span>
+            <span>RLC / 001</span>
+          </div>
+          <span class="hero-stamp" aria-hidden="true">R<br /><i>LC</i></span>
+        </div>
+        <div class="hero-side-label" aria-hidden="true">RANKING LUXURY CLOTH · EST. WITH INTENTION</div>
+      </section>
+
+      <section class="intro-strip" aria-label="Collection details">
+        <div><span class="strip-number">01</span><p>Limited numbered pieces</p></div>
+        <div><span class="strip-number">02</span><p>Four design directions</p></div>
+        <div><span class="strip-number">03</span><p>Curated by the owner</p></div>
+      </section>
+
+      <section class="collection section-pad" id="collection">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> The considered collection</p>
+            <h2>Fewer pieces.<br /><em>More meaning.</em></h2>
+          </div>
+          <p class="section-aside">Preview collection: these sample styles show how a numbered edit could look. Save a design you like and ask the owner to confirm real pieces, pricing, and availability.</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="direction-filters" role="group" aria-label="Filter by design direction">
+            <button class="direction-filter is-active" type="button" data-filter="all" aria-pressed="true">All pieces <span>06</span></button>
+            <button class="direction-filter" type="button" data-filter="essential" aria-pressed="false">Essentialist</button>
+            <button class="direction-filter" type="button" data-filter="tailored" aria-pressed="false">The Tailor</button>
+            <button class="direction-filter" type="button" data-filter="artisan" aria-pressed="false">The Artisan</button>
+            <button class="direction-filter" type="button" data-filter="statement" aria-pressed="false">The Statement</button>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">Search collection</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+            <input id="collectionSearch" type="search" placeholder="Search the edit" autocomplete="off" />
+          </label>
+        </div>
+
+        <p class="results-label" id="resultsLabel" aria-live="polite">Showing 6 numbered pieces</p>
+        <div class="product-grid" id="productGrid">
+          <article class="piece-card" data-style="essential" data-search="shoreline shirt relaxed stripe everyday essentialist">
+            <a class="piece-photo photo-coast" href="#feedback" aria-label="Share feedback about Shoreline shirt">
+              <img src="assets/photos/collection-coast.jpg" alt="Relaxed striped shirt from the Shoreline edit" loading="lazy" />
+              <span class="piece-number">RLC / 001</span>
+              <span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="piece-details">
+              <div><p class="piece-direction">THE ESSENTIALIST</p><h3>Shoreline shirt</h3></div>
+              <button class="save-piece" type="button" data-id="001" aria-pressed="false" aria-label="Add Shoreline shirt to shortlist">+</button>
+            </div>
+            <p class="piece-caption">Easy lines, made for slow days.</p>
+            <div class="piece-meta"><span>Piece 01</span><span>Ask availability</span></div>
+          </article>
+
+          <article class="piece-card" data-style="tailored" data-search="clean cut overshirt structured modern tailoring">
+            <a class="piece-photo photo-blazer" href="#feedback" aria-label="Share feedback about Clean Cut overshirt">
+              <img src="assets/blazer.svg" alt="Illustration of a clean-cut dark overshirt" loading="lazy" />
+              <span class="piece-number">RLC / 002</span><span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="piece-details">
+              <div><p class="piece-direction">THE TAILOR</p><h3>Clean Cut overshirt</h3></div>
+              <button class="save-piece" type="button" data-id="002" aria-pressed="false" aria-label="Add Clean Cut overshirt to shortlist">+</button>
+            </div>
+            <p class="piece-caption">A sharper take on the everyday layer.</p>
+            <div class="piece-meta"><span>Piece 02</span><span>Ask availability</span></div>
+          </article>
+
+          <article class="piece-card" data-style="artisan" data-search="earth form tunic texture artisan detail">
+            <a class="piece-photo photo-artisan" href="#feedback" aria-label="Share feedback about Earth Form tunic">
+              <img src="assets/set.svg" alt="Illustration of an earth-toned artisan tunic" loading="lazy" />
+              <span class="piece-number">RLC / 003</span><span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="piece-details">
+              <div><p class="piece-direction">THE ARTISAN</p><h3>Earth Form tunic</h3></div>
+              <button class="save-piece" type="button" data-id="003" aria-pressed="false" aria-label="Add Earth Form tunic to shortlist">+</button>
+            </div>
+            <p class="piece-caption">A little texture. A lot of character.</p>
+            <div class="piece-meta"><span>Piece 03</span><span>Ask availability</span></div>
+          </article>
+
+          <article class="piece-card" data-style="statement" data-search="after hours set sculptural expressive statement">
+            <a class="piece-photo photo-dress" href="#feedback" aria-label="Share feedback about After Hours set">
+              <img src="assets/dress.svg" alt="Illustration of a sculptural evening outfit" loading="lazy" />
+              <span class="piece-number">RLC / 004</span><span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="piece-details">
+              <div><p class="piece-direction">THE STATEMENT</p><h3>After Hours set</h3></div>
+              <button class="save-piece" type="button" data-id="004" aria-pressed="false" aria-label="Add After Hours set to shortlist">+</button>
+            </div>
+            <p class="piece-caption">For the moments that call for more.</p>
+            <div class="piece-meta"><span>Piece 04</span><span>Ask availability</span></div>
+          </article>
+
+          <article class="piece-card" data-style="essential" data-search="still form long coat classic essentialist">
+            <a class="piece-photo photo-coat" href="#feedback" aria-label="Share feedback about Still Form coat">
+              <img src="assets/coat.svg" alt="Illustration of a classic long coat" loading="lazy" />
+              <span class="piece-number">RLC / 005</span><span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="piece-details">
+              <div><p class="piece-direction">THE ESSENTIALIST</p><h3>Still Form coat</h3></div>
+              <button class="save-piece" type="button" data-id="005" aria-pressed="false" aria-label="Add Still Form coat to shortlist">+</button>
+            </div>
+            <p class="piece-caption">Quiet confidence, season after season.</p>
+            <div class="piece-meta"><span>Piece 05</span><span>Ask availability</span></div>
+          </article>
+
+          <article class="piece-card" data-style="tailored" data-search="open horizon shirt relaxed tailoring owner">
+            <a class="piece-photo photo-owner" href="#feedback" aria-label="Share feedback about Open Horizon shirt">
+              <img src="assets/photos/collection-owner.jpg" alt="The collection owner in a relaxed dark shirt" loading="lazy" />
+              <span class="piece-number">RLC / 006</span><span class="photo-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="piece-details">
+              <div><p class="piece-direction">THE TAILOR</p><h3>Open Horizon shirt</h3></div>
+              <button class="save-piece" type="button" data-id="006" aria-pressed="false" aria-label="Add Open Horizon shirt to shortlist">+</button>
+            </div>
+            <p class="piece-caption">A relaxed silhouette with a point of view.</p>
+            <div class="piece-meta"><span>Piece 06</span><span>Ask availability</span></div>
+          </article>
+        </div>
+        <div class="empty-results" id="emptyResults" hidden>No pieces match that search. Try another word or design direction.</div>
+      </section>
+
+      <section class="designer-section" id="designers">
+        <div class="designer-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Find your point of view</p>
+          <h2>Which direction<br />feels <em>like you?</em></h2>
+          <p>Start with the feeling. We’ll show you pieces from that design direction.</p>
+        </div>
+        <div class="designer-list">
+          <button class="designer-choice" type="button" data-pick="essential"><span class="designer-index">01</span><span class="designer-title">The Essentialist</span><span class="designer-desc">Clean, calm, easy to wear.</span><span class="designer-arrow">↗</span></button>
+          <button class="designer-choice" type="button" data-pick="tailored"><span class="designer-index">02</span><span class="designer-title">The Tailor</span><span class="designer-desc">Considered shape and structure.</span><span class="designer-arrow">↗</span></button>
+          <button class="designer-choice" type="button" data-pick="artisan"><span class="designer-index">03</span><span class="designer-title">The Artisan</span><span class="designer-desc">Texture, craft, and detail.</span><span class="designer-arrow">↗</span></button>
+          <button class="designer-choice" type="button" data-pick="statement"><span class="designer-index">04</span><span class="designer-title">The Statement</span><span class="designer-desc">Expressive pieces, worn your way.</span><span class="designer-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="owner-story" id="story">
+        <div class="owner-photo">
+          <img src="assets/photos/owner-portrait.jpg" alt="Portrait of the owner of Ranking Luxury Cloth" loading="lazy" />
+          <span class="owner-photo-label">THE PERSON BEHIND THE EDIT</span>
+        </div>
+        <div class="owner-copy">
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> A note from the owner</p>
+          <h2>Personal taste.<br /><em>Thoughtfully worn.</em></h2>
+          <p>Ranking Luxury Cloth is built around a simple idea: the pieces we keep close should feel considered. This first edit is a starting point—and your choices will help shape what we bring forward next.</p>
+          <a class="text-link text-link-dark" href="#feedback">Help shape the next edit <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="feedback-section" id="feedback">
+        <div class="feedback-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A conversation, not a checkout</p>
+          <h2>Tell us what<br /><em>you want to wear.</em></h2>
+          <p>Choose your favorite direction, leave a note, and send your feedback directly to the business. Add your email if you would like a personal reply.</p>
+          <p class="privacy-note"><span aria-hidden="true">↗</span> Formspree delivers your message. Your email is used to reply to you, not to create an account.</p>
+        </div>
+        <form class="feedback-form" id="feedbackForm" action="https://formspree.io/f/xaejbgjl" method="POST">
+          <input type="hidden" name="_subject" value="New collection feedback — Ranking Luxury Cloth" />
+          <input type="hidden" name="photo_link" id="feedbackPhotoLink" value="" />
+          <label for="feedbackEmail">Your email, so we can reply</label>
+          <input class="feedback-text-input" id="feedbackEmail" name="_replyto" type="email" autocomplete="email" maxlength="254" placeholder="you@example.com" required />
+
+          <label for="feedbackDirection">Which design direction speaks to you?</label>
+          <select id="feedbackDirection" name="direction" required>
+            <option value="" selected disabled>Choose a direction</option>
+            <option>The Essentialist</option>
+            <option>The Tailor</option>
+            <option>The Artisan</option>
+            <option>The Statement</option>
+          </select>
+
+          <label for="feedbackPiece">Which numbered piece caught your eye?</label>
+          <select id="feedbackPiece" name="piece">
+            <option value="">I’m exploring the whole edit</option>
+            <option>RLC / 001 — Shoreline shirt</option>
+            <option>RLC / 002 — Clean Cut overshirt</option>
+            <option>RLC / 003 — Earth Form tunic</option>
+            <option>RLC / 004 — After Hours set</option>
+            <option>RLC / 005 — Still Form coat</option>
+            <option>RLC / 006 — Open Horizon shirt</option>
+          </select>
+
+          <fieldset>
+            <legend>What should we make more of?</legend>
+            <div class="feedback-options">
+              <label><input type="radio" name="vote" value="Everyday staples" required /><span>Everyday staples</span></label>
+              <label><input type="radio" name="vote" value="Tailored pieces" /><span>Tailored pieces</span></label>
+              <label><input type="radio" name="vote" value="Distinctive details" /><span>Distinctive details</span></label>
+            </div>
+          </fieldset>
+
+          <label for="feedbackNote">Anything else? <span class="optional">(optional)</span></label>
+          <textarea id="feedbackNote" name="note" rows="3" maxlength="500" placeholder="A color, a fit, a piece you have in mind…"></textarea>
+          <button class="button button-light button-share" type="submit">Send your feedback <span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="feedbackStatus" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#home"><span class="wordmark-icon">R</span><span class="wordmark-name">RANKING <b>LUXURY CLOTH</b></span></a>
+      <p>Wear what feels like you.</p>
+      <a href="#home">Back to top ↑</a>
+      <span class="copyright">© <span id="year"></span> Ranking Luxury Cloth</span>
+    </footer>
+
+    <div class="scrim" id="scrim"></div>
+    <aside class="shortlist-panel" id="shortlistPanel" aria-hidden="true" aria-labelledby="shortlistTitle">
+      <div class="panel-heading">
+        <div><p class="eyebrow eyebrow-dark">Your saved pieces</p><h2 id="shortlistTitle">Your shortlist <span id="panelCount">(0)</span></h2></div>
+        <button class="panel-close" type="button" aria-label="Close shortlist">×</button>
+      </div>
+      <div class="shortlist-items" id="shortlistItems"><p class="shortlist-empty">Save a piece to start your shortlist.</p></div>
+      <div class="panel-bottom">
+        <p>Send your selected styles and their photo links to the business. Add your email so the owner can reply. Photos are links in the email, not attachments.</p>
+        <form class="shortlist-form" id="shortlistForm" action="https://formspree.io/f/xaejbgjl" method="POST">
+          <input type="hidden" name="_subject" value="Selected-piece enquiry — Ranking Luxury Cloth" />
+          <input type="hidden" name="selected_pieces" id="shortlistPieceData" value="" />
+          <input type="hidden" name="photo_links" id="shortlistPhotoLinks" value="" />
+          <label class="sr-only" for="shortlistEmail">Your email, so the owner can reply</label>
+          <input id="shortlistEmail" name="_replyto" type="email" autocomplete="email" maxlength="254" placeholder="Your email address" required />
+          <label class="sr-only" for="shortlistNote">Optional message to the owner</label>
+          <textarea id="shortlistNote" name="message" rows="2" maxlength="500" placeholder="Optional message for the owner"></textarea>
+          <button class="button button-dark" id="shareShortlist" type="submit" disabled>Send enquiry by email <span aria-hidden="true">↗</span></button>
+        </form>
+        <span class="panel-status" id="shortlistStatus" aria-live="polite"></span>
+      </div>
+    </aside>
+
+    <button class="chat-launcher" id="chatLauncher" type="button" aria-expanded="false" aria-controls="siteChat" aria-label="Open style assistant">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H6l-3 2v-6a7.5 7.5 0 1 1 17-3.5Z"/><path d="M8 11h.01M12 11h.01M16 11h.01"/></svg>
+      <span>Need a hand?</span>
+    </button>
+    <section class="site-chat" id="siteChat" aria-label="Ranking Luxury Cloth style assistant" aria-hidden="true">
+      <header class="chat-header">
+        <div class="chat-avatar">R</div>
+        <div><h2>Style assistant</h2><p><span class="online-dot"></span> Here to help you explore</p></div>
+        <button class="chat-close" id="chatClose" type="button" aria-label="Close chat">×</button>
+      </header>
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-relevant="additions">
+        <div class="chat-bubble assistant-bubble">Hi there! Welcome to Ranking Luxury Cloth. I can help you explore our numbered collection or pass a question to the owner.</div>
+        <div class="chat-quick-actions">
+          <button type="button" data-chat-action="collection">Explore the collection</button>
+          <button type="button" data-chat-action="numbered">How do numbered pieces work?</button>
+          <button type="button" data-chat-action="owner">Talk to the owner</button>
+        </div>
+      </div>
+      <div class="chat-handoff" id="chatHandoff" hidden>
+        <p>Leave your email and the owner can reply. This sends your chat to the business inbox; it is not live agent chat.</p>
+        <form id="chatHandoffForm" action="https://formspree.io/f/xaejbgjl" method="POST">
+          <input type="hidden" name="_subject" value="Chat support request — Ranking Luxury Cloth" />
+          <input type="hidden" name="chat_transcript" id="chatTranscript" value="" />
+          <label class="sr-only" for="chatEmail">Your email for a reply</label>
+          <input id="chatEmail" name="_replyto" type="email" autocomplete="email" maxlength="254" placeholder="Your email address" required />
+          <button class="chat-send-owner" type="submit">Email the owner <span aria-hidden="true">↗</span></button>
+          <p class="chat-handoff-status" id="chatHandoffStatus" aria-live="polite"></p>
+        </form>
+      </div>
+      <form class="chat-composer" id="chatComposer">
+        <label class="sr-only" for="chatMessage">Ask a question</label>
+        <input id="chatMessage" type="text" maxlength="400" placeholder="Ask us something…" autocomplete="off" />
+        <button type="submit" aria-label="Send message"><span aria-hidden="true">↑</span></button>
+      </form>
+      <p class="chat-disclaimer">Instant automated guidance · Owner replies by email</p>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
